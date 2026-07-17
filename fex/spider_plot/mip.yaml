@@ -1,0 +1,10 @@
+name: spider_plot
+description: "Create a spider or radar plot with customizable individual axes."
+version: ""
+license: "BSD-2-Clause"
+homepage: "https://www.mathworks.com/matlabcentral/fileexchange/59561-spider_plot"
+repository: "https://github.com/NewGuy012/spider_plot"
+dependencies: []
+
+paths:
+  - path: "."

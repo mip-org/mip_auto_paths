@@ -1,0 +1,10 @@
+name: customizable-heat-maps
+description: "Displays a matrix as a customizable heatmap image with options for colormaps, text labels, tick labels, grid lines, and colorbars."
+version: ""
+license: ""
+homepage: ""
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

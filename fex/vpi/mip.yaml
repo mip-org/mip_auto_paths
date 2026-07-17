@@ -1,0 +1,10 @@
+name: vpi
+description: "Variable precision integer arithmetic for MATLAB via an overloaded vpi class, plus number-theoretic utilities (primes, factoring, modular arithmetic)."
+version: "5.0"
+license: "BSD-2-Clause"
+homepage: ""
+repository: ""
+dependencies: []
+
+paths:
+  - path: "VariablePrecisionIntegers"

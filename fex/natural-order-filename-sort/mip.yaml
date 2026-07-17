@@ -1,0 +1,10 @@
+name: natural-order-filename-sort
+description: "Natural-order / alphanumeric sort of filenames or foldernames, sorting names, extensions, and path levels separately so numbers and shorter names order correctly."
+version: ""
+license: "BSD-3-Clause"
+homepage: "https://www.mathworks.com/matlabcentral/fileexchange/47434"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

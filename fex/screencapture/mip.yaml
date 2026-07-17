@@ -1,0 +1,10 @@
+name: screencapture
+description: "Capture a screen-shot of a MATLAB figure, GUI component, or screen area into an image file, a MATLAB matrix, the clipboard, or a printer."
+version: "1.20"
+license: ""
+homepage: "http://UndocumentedMatlab.com/blog/screencapture-utility/"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

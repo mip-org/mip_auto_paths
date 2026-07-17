@@ -1,0 +1,10 @@
+name: crameri
+description: "Perceptually uniform scientific colormaps by Fabio Crameri, provided as a simple MATLAB colormap function."
+version: ""
+license: ""
+homepage: "https://www.mathworks.com/matlabcentral/fileexchange/68546-crameri-perceptually-uniform-scientific-colormaps"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

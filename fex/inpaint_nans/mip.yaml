@@ -1,0 +1,16 @@
+name: inpaint_nans
+description: "Interpolates and extrapolates over NaN elements in arrays by solving elliptic PDE boundary value problems, with several selectable methods and optional spherical/toroidal boundary conditions."
+version: ""
+license: "BSD-2-Clause"
+homepage: "https://www.mathworks.com/matlabcentral/fileexchange/4551"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "Inpaint_nans"
+
+extra_paths:
+  examples:
+    - path: "Inpaint_nans/demo"
+  tests:
+    - path: "Inpaint_nans/test"

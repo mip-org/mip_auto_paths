@@ -1,0 +1,10 @@
+name: findjobj
+description: "Find Java handles of MATLAB graphic objects, with an interactive hierarchy browser and a fast lookup variant (findjobj_fast)."
+version: "1.53"
+license: "BSD-3-Clause"
+homepage: "https://undocumentedmatlab.com/articles/findjobj"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

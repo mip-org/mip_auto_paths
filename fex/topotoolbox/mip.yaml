@@ -1,0 +1,25 @@
+name: topotoolbox
+description: "MATLAB functions for topographic analysis and modeling of relief, flow pathways, stream networks, and landscape evolution in digital elevation models."
+version: "2.4"
+license: "GPL-3.0"
+homepage: "http://topotoolbox.wordpress.com"
+repository: "https://github.com/wschwanghart/topotoolbox"
+dependencies: []
+
+paths:
+  - path: "."
+  - path: "colormaps"
+  - path: "EGM96"
+  - path: "GIStools"
+  - path: "IOtools"
+  - path: "ttlem"
+  - path: "ttlem/hylands"
+  - path: "ttlem/LateralDisplacement"
+  - path: "utilities"
+
+extra_paths:
+  examples:
+    - path: "help"
+    - path: "DEMdata"
+    - path: "ttlem/Help"
+    - path: "ttlem/DEMs"

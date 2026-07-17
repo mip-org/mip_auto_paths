@@ -1,0 +1,10 @@
+name: dmsuite
+description: "MATLAB Differentiation Matrix Suite by Weideman and Reddy: spectral collocation differentiation matrices (Chebyshev, Hermite, Laguerre, Fourier, sinc), FFT-based derivatives, barycentric interpolation, and orthogonal polynomial roots."
+version: ""
+license: ""
+homepage: ""
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

@@ -1,0 +1,11 @@
+name: tdms-reader
+description: "Reads National Instruments TDMS files into MATLAB, with support for reading individual channels or groups and subsets of data."
+version: "2.6"
+license: "BSD-3-Clause"
+homepage: ""
+repository: ""
+dependencies: []
+
+paths:
+  - path: "v2p6"
+  - path: "v2p6/tdmsSubfunctions"

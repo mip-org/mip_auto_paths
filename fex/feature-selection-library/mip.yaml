@@ -1,0 +1,16 @@
+name: feature-selection-library
+description: "Collection of state-of-the-art feature selection algorithms for MATLAB, including Infinite Feature Selection, ILFS, ECFS, mRMR, ReliefF, Fisher score, UDFS, MCFS, LLCFS, CFS, FSASL, DGUFS, UFSwithOL, RFE, and L0."
+version: "6.2"
+license: "BSD-3-Clause"
+homepage: "http://giorgioroffo.uk"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "lib"
+  - path: "methods"
+  - path: "eval_metrics"
+
+extra_paths:
+  examples:
+    - path: "."

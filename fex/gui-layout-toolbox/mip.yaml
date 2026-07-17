@@ -1,0 +1,14 @@
+name: gui-layout-toolbox
+description: "Layout managers (boxes, grids, panels, and tabs in the uix and uiextras namespaces) for arranging components in MATLAB user interfaces."
+version: "2.4.2"
+license: "BSD-2-Clause"
+homepage: "https://www.mathworks.com/matlabcentral/fileexchange/47982-gui-layout-toolbox"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "layout"
+
+extra_paths:
+  examples:
+    - path: "layoutdoc"

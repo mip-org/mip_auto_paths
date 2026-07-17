@@ -1,0 +1,16 @@
+name: toolbox-graph
+description: "Toolbox for loading, displaying, and processing graphs and triangulated meshes, including parameterization, curvature, Laplacians, and shortest-path computation."
+version: ""
+license: "BSD-2-Clause"
+homepage: "https://www.mathworks.com/matlabcentral/fileexchange/5355"
+repository: ""
+dependencies: []
+
+paths:
+  - path: "toolbox_graph"
+  - path: "toolbox_graph/toolbox"
+  - path: "toolbox_graph/off"
+
+extra_paths:
+  tests:
+    - path: "toolbox_graph/tests"

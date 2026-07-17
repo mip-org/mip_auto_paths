@@ -1,0 +1,10 @@
+name: grabit
+description: "GUI tool for extracting data points from an image file by calibrating axes and clicking on points."
+version: "2.3"
+license: ""
+homepage: ""
+repository: ""
+dependencies: []
+
+paths:
+  - path: "."

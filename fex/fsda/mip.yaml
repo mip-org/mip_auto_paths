@@ -1,0 +1,26 @@
+name: fsda
+description: "Flexible Statistics for Data Analysis (FSDA) toolbox for robust regression, robust multivariate analysis, clustering, and outlier detection."
+version: ""
+license: ""
+homepage: "http://rosa.unipr.it/FSDA.html"
+repository: "https://github.com/UniprJRC/FSDA.git"
+dependencies: []
+
+paths:
+  - path: "."
+  - path: "regression"
+  - path: "multivariate"
+  - path: "clustering"
+  - path: "graphics"
+  - path: "combinatorial"
+  - path: "utilities"
+  - path: "utilities_stat"
+  - path: "datasets/regression"
+  - path: "datasets/multivariate"
+  - path: "datasets/multivariate_regression"
+  - path: "datasets/clustering"
+
+extra_paths:
+  examples:
+    - path: "examples"
+    - path: "doc"

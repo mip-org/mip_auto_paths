@@ -1,0 +1,16 @@
+name: geom3d
+description: "Creation, transformation, manipulation, and visualization of 3D geometric primitives (points, lines, planes, polyhedra) and 3D surface meshes."
+version: "1.23"
+license: ""
+homepage: ""
+repository: "https://github.com/mattools/matGeom"
+dependencies: []
+
+paths:
+  - path: "geom3d"
+  - path: "meshes3d"
+
+extra_paths:
+  examples:
+    - path: "demos-geom3d"
+    - path: "demos-meshes3d"
