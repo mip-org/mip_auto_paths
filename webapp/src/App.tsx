@@ -10,7 +10,10 @@ import { runDetector } from "./detector/runDetector";
 import { extractPackage } from "./extract";
 import type { AgentResult, DetectorResult, PkgTree } from "./types";
 
-const DEFAULT_MODEL = "anthropic/claude-sonnet-4.5";
+const DEFAULT_MODEL = "openai/gpt-4.1-mini";
+// The default before 2026-07-18; it was auto-persisted to localStorage, so
+// migrate anyone who never explicitly picked a model.
+const OLD_DEFAULT_MODEL = "anthropic/claude-sonnet-4.5";
 
 interface LogLine {
   text: string;
@@ -30,9 +33,10 @@ export default function App() {
   const [apiKey, setApiKey] = useState(
     () => localStorage.getItem("openrouter_api_key") ?? ""
   );
-  const [model, setModel] = useState(
-    () => localStorage.getItem("openrouter_model") ?? DEFAULT_MODEL
-  );
+  const [model, setModel] = useState(() => {
+    const stored = localStorage.getItem("openrouter_model");
+    return !stored || stored === OLD_DEFAULT_MODEL ? DEFAULT_MODEL : stored;
+  });
   const [models, setModels] = useState<string[]>([]);
   const [running, setRunning] = useState(false);
   const [dragOver, setDragOver] = useState(false);
