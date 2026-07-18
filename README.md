@@ -45,6 +45,12 @@ growing set of File Exchange packages. Current status: **71/75 pass** (see
   source copy), diffs it against the detector's own output. Used to sanity
   check the detector against fresh agent runs outside the tracked fex/
   corpus; `agent_runs/` itself is gitignored scratch space.
+- `webapp/` — browser version of the same agent-vs-detector comparison:
+  drop in a package zip downloaded from the File Exchange, it is extracted
+  in the browser, the detector runs on it under numbl (npm package), an
+  OpenRouter agent writes a mip.yaml from the same tree via
+  `agent_prompt.md`, and the two are diffed. See `webapp/README.md`.
+  Deployed to GitHub Pages on push to main.
 
 ## Detector strategy (priority order)
 
